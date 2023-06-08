@@ -1,0 +1,1 @@
+This page is for outlining Templates that can be gained through exploration and significant events in game.
