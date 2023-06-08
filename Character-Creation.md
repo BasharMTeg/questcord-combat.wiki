@@ -1,8 +1,12 @@
 This page is for character creation, class ideas and mechanics.
 
+## Attributes
+
+Numerical values denoting character aptitudes and prowess.
+
 ## Classes
 
-Classic character concepts from our favorite fantasy RPGs
+Classic character concepts from our favorite fantasy RPGs.
 
 ## Perks
 
